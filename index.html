@@ -114,7 +114,7 @@
 
     .nav-links a:hover::after { transform: scaleX(1); }
 
-    .dots { justify-self: start; font-size: 22px; letter-spacing: 3px; line-height: 1; color: var(--terracotta); text-decoration: none; }
+    .nav-links { grid-column: 2; }
 
     /* ── Buttons ── */
     .btn {
@@ -513,7 +513,6 @@
     @media (max-width: 860px) {
       .nav-links { gap: 18px; overflow-x: auto; scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); padding-right: 24px; }
       .nav-links::-webkit-scrollbar { display: none; }
-      .dots { display: none; }
       .nav .wrap { display: flex; justify-content: space-between; }
       .contact-grid { grid-template-columns: 1fr; gap: 40px; }
       /* narrow screens: photo beside the ABOUT ME heading, text underneath */
@@ -558,7 +557,6 @@
   <!-- NAV -->
   <header class="nav">
     <div class="wrap">
-      <a class="dots" href="#" aria-label="Back to top">&bull;&bull;&bull;</a>
       <ul class="nav-links label">
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
@@ -573,7 +571,7 @@
 
   <main>
     <!-- HERO -->
-    <section class="hero-screen">
+    <section class="hero-screen" id="top">
       <div class="sunburst" aria-hidden="true"></div>
       <div class="hero wrap">
         <div class="hero-top label"><span>Developer / Researcher</span><span>IIIT Sri City</span></div>
@@ -802,7 +800,7 @@
         </div>
         <footer>
           <span>© 2026 Harshita Karnam</span>
-          <a href="#top" onclick="scrollTo({top:0});return false;">Back to top ↑</a>
+          <a href="#top">Back to top ↑</a>
         </footer>
       </div>
     </section>
