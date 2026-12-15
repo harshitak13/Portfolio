@@ -1,6 +1,6 @@
 # ✦ Harshita Karnam — Personal Portfolio
 
-A bold, vibrant personal portfolio website built with vanilla HTML, CSS, and JavaScript. No frameworks, no build tools — just clean code that deploys anywhere in seconds.
+An editorial-style portfolio (cream background, terracotta / gold / olive / teal palette) built with vanilla HTML, CSS, and JavaScript. No frameworks, no build tools — just clean code that deploys anywhere in seconds.
 
 ## 🌐 Live Site
 
@@ -10,8 +10,12 @@ A bold, vibrant personal portfolio website built with vanilla HTML, CSS, and Jav
 
 ## ✨ Features
 
-- **Fully responsive** — looks great on mobile, tablet, and desktop
-- **Animated UI** — floating gradient blobs, scroll-reveal animations, morphing shapes
+- **Animated first screen** — slowly turning retro sunburst; PORTFOLIO letters drop in and the name writes across
+- **Torn-paper sections** — Projects, Experience and Contact sit on full-width terracotta / deep-teal bands with ripped edges, plus a paper-grain texture
+- **Single scrolling page** — sections flip down into place as you scroll (turned off for visitors who prefer reduced motion)
+- **Custom cursor** — a translucent circle that follows the mouse and grows over links (mouse/trackpad only; phones keep normal touch)
+- **Fully responsive** — works on phones and desktops
+- **Resume link** — the Resume button in the header, the About section and Contact all open `Harshita_Karnam.pdf`
 - **Contact form** — powered by EmailJS, messages land directly in your inbox (no backend needed)
 - **Zero dependencies** — single `index.html` file, nothing to install
 - **Fast** — no frameworks, loads instantly
